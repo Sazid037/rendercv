@@ -1,0 +1,68 @@
+cv:
+  name: Sazid Hossain
+  location: Dhaka, Bangladesh
+  email: sazid8889@gmail.com
+  phone: "+8801537527898"
+  sections:
+    summary:
+      - "Management Information Systems student with a strong foundation in data analysis, business intelligence, and problem-solving. Skilled in Excel, SQL, and Power BI, with hands-on experience in analyzing data and supporting decision-making. Seeking to contribute to a dynamic organization while developing practical skills and gaining industry experience."
+    experience:
+      - company: Misr Clothing
+        position: Data Analyst
+        start_date: "2024"
+        end_date: "2025"
+        summary: "Misr Clothing is an online clothing brand. Responsible for supporting data-driven decision-making across sales, inventory, and product performance."
+        highlights:
+          - "Analysed sales and customer data using Excel and Power BI to identify revenue patterns and buying behaviour"
+          - "Built interactive dashboards to track monthly revenue, product performance, and key business KPIs"
+          - "Identified inventory trends and provided actionable insights that improved stock management decisions"
+    education:
+      - institution: University of Dhaka
+        area: Management Information Systems (MIS)
+        degree: BBA
+        start_date: "2022-09"
+        end_date: "2026"
+        highlights:
+          - "Currently enrolled in 4th year"
+      - institution: BAF Shaheen College Chittagong
+        area: Business Studies
+        degree: HSC
+        summary: "GPA: 4.92 / 5.00"
+    skills:
+      - label: "Data Analysis & BI"
+        details: "SQL, Microsoft Power BI, DAX, Data Visualization, KPI Reporting, Dashboard Development"
+      - label: "Programming"
+        details: "Python (Beginner–Advanced), Excel Automation"
+      - label: "Spreadsheets & Productivity"
+        details: "Microsoft Excel (Advanced), Microsoft Word, Microsoft PowerPoint"
+      - label: "AI & Emerging Tools"
+        details: "Generative AI, Prompt Engineering, DeepSeek, AI-assisted workflows"
+      - label: "Design"
+        details: "Canva, Graphic Design, Data Storytelling"
+      - label: "Business & Analytical"
+        details: "Data-driven Decision Making, Management Information Systems, Business Intelligence"
+    licenses_and_certifications:
+      - name: "Microsoft Office: Excel, PowerPoint & Word [3-in-1]"
+        location: Udemy
+        date: "2026-02"
+        highlights:
+          - "Credential ID: UC-4a2fe11a-8802-40c6-be59-2f0a28448873"
+      - name: "Generative AI Masterclass: How to Supercharge 20+ AI Tools"
+        location: Udemy
+        date: "2025-06"
+        highlights:
+          - "Credential ID: UC-448eb468-c2d5-4de5-be3e-b6497b97df0c"
+      - name: "Microsoft Power BI DAX from Scratch"
+        location: Udemy
+        date: "2023-06"
+        highlights:
+          - "Credential ID: UC-82a820ea-a7c9-41ec-9cfc-7c0300481923"
+      - name: "Canva Graphics Design Course"
+        date: "2021-07"
+design:
+  theme: harvard
+locale:
+  language: english
+settings:
+  render_command:
+    output_folder: rendercv_output
